@@ -42,7 +42,7 @@
   --muted: #6e6e73;
   --secondary: #515154;
   --link: #0066cc;
-  --border: #ebebeb;
+  --border: #d2d2d7;
   --danger: #d70015;
 }
 
@@ -132,6 +132,22 @@
   }
 }
 
+/* Hero background image: fade in to prevent jarring pop */
+@keyframes hero-bg-fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.hero-bg-image {
+  animation: hero-bg-fade 600ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-bg-image {
+    animation: none;
+  }
+}
+
 /* Project cards: rise-in on load, staggered per card */
 @keyframes card-rise-up {
   from {
@@ -155,15 +171,31 @@
 }
 
 /* MDX code rendering: no backtick decoration around inline code, and a
-   surface-colored background on code blocks (typography plugin's default
-   pre background is semi-transparent black, which is nearly invisible on
-   the dark canvas) */
+   canvas-colored background on code blocks in light mode (surface = #fff,
+   invisible against white page); dark mode keeps the surface (#1d1d1f). */
 .prose code::before,
 .prose code::after {
   content: none;
 }
 
 .prose pre {
+  background-color: var(--color-canvas);
+  border: 1px solid var(--color-border);
+  color: var(--color-foreground);
+}
+
+.dark .prose pre {
+  background-color: var(--color-surface);
+  border-color: transparent;
+}
+
+.prose :not(pre) > code {
+  background-color: var(--color-canvas);
+  padding: 0.1em 0.35em;
+  border-radius: 0;
+}
+
+.dark .prose :not(pre) > code {
   background-color: var(--color-surface);
 }
 
