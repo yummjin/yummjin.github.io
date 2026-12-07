@@ -53,7 +53,7 @@ export default function WorkPage({
   return (
     <>
       <Head>
-        <title>Work</title>
+        <title>Yujin | Work</title>
         <meta name="description" content="지금까지의 경험과 참여한 프로젝트" />
       </Head>
 

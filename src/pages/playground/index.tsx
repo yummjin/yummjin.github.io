@@ -33,7 +33,7 @@ export default function PlaygroundPage() {
   return (
     <>
       <Head>
-        <title>Playground</title>
+        <title>Yujin | Playground</title>
         <meta name="description" content="Yujin's playground" />
       </Head>
 

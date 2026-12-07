@@ -40,18 +40,18 @@ export default function BlogPage({
   return (
     <>
       <Head>
-        <title>블로그</title>
+        <title>Yujin | Blog</title>
         <meta name="description" content="Yujin's blog" />
       </Head>
 
       <main className="px-content mx-auto flex max-w-[1000px] flex-col gap-8 pt-12 pb-20">
         <PageHeader
-          title="블로그"
+          title="Blog"
           description="개발과 일상에 대한 기록을 남겨요."
         />
 
         <div>
-          <div className="border-foreground flex items-end justify-between gap-4 border-b">
+          <div className="border-border flex items-end justify-between gap-4 border-b">
             <div className="flex flex-wrap gap-x-4 gap-y-1 pb-1">
               <FilterTab
                 label="전체"
@@ -71,7 +71,7 @@ export default function BlogPage({
             <div
               role="group"
               aria-label="보기 방식"
-              className="border-foreground flex shrink-0 border border-b-0"
+              className="border-border flex shrink-0 border border-b-0"
             >
               <ViewToggle
                 label="GRID"
@@ -82,7 +82,7 @@ export default function BlogPage({
                 label="LIST"
                 selected={view === "list"}
                 onClick={() => setView("list")}
-                className="border-foreground border-l"
+                className="border-border border-l"
               />
             </div>
           </div>
@@ -90,7 +90,7 @@ export default function BlogPage({
           {view === "list" ? (
             <ul>
               {visiblePosts.map((post) => (
-                <li key={post.slug} className="border-foreground border-b">
+                <li key={post.slug} className="border-border border-b">
                   <Link
                     href={`/blog/${post.slug}`}
                     className="flex gap-6 py-5 transition-opacity duration-200 hover:opacity-70"
