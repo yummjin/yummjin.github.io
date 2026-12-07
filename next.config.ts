@@ -1,16 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "export",
+  trailingSlash: true,
   reactStrictMode: true,
   images: {
+    unoptimized: true,
     domains: ["picsum.photos", "velog.velcdn.com"],
-  },
-  async redirects() {
-    return [
-      { source: "/projects", destination: "/work", permanent: true },
-      { source: "/projects/:id", destination: "/work/:id", permanent: true },
-    ];
   },
 };
 

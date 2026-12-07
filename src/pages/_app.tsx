@@ -1,5 +1,4 @@
 import "@/styles/globals.css";
-import { Analytics } from "@vercel/analytics/next";
 import type { AppProps } from "next/app";
 
 import { Footer } from "@/components/Footer";
@@ -12,7 +11,6 @@ export default function App({ Component, pageProps }: AppProps) {
       <Header />
       <Component {...pageProps} />
       <Footer />
-      <Analytics />
     </ThemeProvider>
   );
 }
