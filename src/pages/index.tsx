@@ -31,15 +31,6 @@ export default function Home({
       <main>
         <section>
           <div className="px-content mx-auto max-w-[1000px] py-12 md:py-20">
-            <div className="relative mb-6 aspect-[16/9] w-full overflow-hidden md:aspect-auto md:h-[400px]">
-              <Image
-                src="/images/hero.webp"
-                alt=""
-                fill
-                className="object-cover"
-                priority
-              />
-            </div>
             <p className="text-body-small text-muted mb-4">
               Frontend Developer
             </p>
