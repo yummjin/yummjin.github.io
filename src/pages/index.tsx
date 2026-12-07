@@ -29,15 +29,41 @@ export default function Home({
       </Head>
 
       <main>
-        <section>
-          <div className="px-content mx-auto max-w-[1000px] py-12 md:py-20">
-            <p className="text-body-small text-muted mb-4">
+        <section
+          className="relative overflow-hidden"
+          style={{ backgroundColor: "#5b9ed8" }}
+        >
+          <Image
+            src="/images/windows_xp.jpg"
+            alt=""
+            fill
+            priority
+            quality={75}
+            sizes="100vw"
+            className="hero-bg-image object-cover object-center"
+            style={{ zIndex: 0 }}
+          />
+          <div
+            className="absolute inset-0"
+            style={{ background: "rgba(0,0,0,0.38)", zIndex: 1 }}
+          />
+          <div
+            className="px-content relative mx-auto max-w-[1000px] py-12 md:py-20"
+            style={{ zIndex: 2 }}
+          >
+            <p
+              className="text-body-small mb-4"
+              style={{ color: "rgba(255,255,255,0.7)" }}
+            >
               Frontend Developer
             </p>
-            <h1 className="text-body">
+            <h1 className="text-body" style={{ color: "#ffffff" }}>
               프론트엔드 개발자 한유진이에요.
             </h1>
-            <p className="text-body text-secondary max-w-[480px]">
+            <p
+              className="text-body max-w-[480px]"
+              style={{ color: "rgba(255,255,255,0.75)" }}
+            >
               사용자를 먼저 생각하며, 일상에 녹아드는 제품을 만들어요.
             </p>
           </div>
@@ -51,39 +77,36 @@ export default function Home({
                 전체보기 →
               </Link>
             </div>
-            <div className="flex flex-col gap-5">
-              <div className="grid grid-cols-1 gap-5 sm:grid-cols-3">
-                {posts.slice(0, 3).map((post) => (
-                  <Link
-                    key={post.slug}
-                    href={`/blog/${post.slug}`}
-                    className="border-border flex w-full flex-col gap-2 border-[0.5px] p-4 transition-opacity hover:opacity-70 sm:aspect-square"
-                  >
-                    <h3 className="text-tile-heading text-foreground">
-                      {post.title}
-                    </h3>
-                    <p className="text-body-small text-secondary">
-                      {post.description}
-                    </p>
-                    <p className="text-caption text-muted border-border mt-auto w-fit border-[0.5px] px-1.5 py-0.5">
-                      {post.date}
-                    </p>
-                  </Link>
-                ))}
-              </div>
+            <div className="grid grid-cols-1 gap-5 sm:grid-cols-3">
+              {posts.slice(0, 3).map((post) => (
+                <Link
+                  key={post.slug}
+                  href={`/blog/${post.slug}`}
+                  className="border-border flex w-full flex-col gap-2 border p-4 transition-opacity hover:opacity-70 sm:aspect-square"
+                >
+                  <h3 className="text-tile-heading text-foreground">
+                    {post.title}
+                  </h3>
+                  <p className="text-body-small text-secondary">
+                    {post.description}
+                  </p>
+                  <p className="text-caption text-muted border-border mt-auto w-fit border px-1.5 py-0.5">
+                    {post.date}
+                  </p>
+                </Link>
+              ))}
               {posts[3] && (
                 <Link
                   href={`/blog/${posts[3].slug}`}
-                  className="border-border flex flex-col justify-between gap-2 border-[0.5px] p-5 transition-opacity hover:opacity-70"
+                  className="border-border flex flex-col justify-between gap-2 border p-4 transition-opacity hover:opacity-70 sm:col-span-3 sm:aspect-[3/1]"
                 >
                   <h3 className="text-tile-heading text-foreground">
                     {posts[3].title}
                   </h3>
-
                   <p className="text-body-small text-secondary">
                     {posts[3].description}
                   </p>
-                  <p className="text-caption text-muted border-border mt-6 w-fit border-[0.5px] px-1.5 py-0.5">
+                  <p className="text-caption text-muted border-border mt-auto w-fit border px-1.5 py-0.5">
                     {posts[3].date}
                   </p>
                 </Link>
@@ -103,7 +126,7 @@ export default function Home({
                   className="card-rise group flex flex-col gap-2"
                   style={{ animationDelay: `${index * 80}ms` }}
                 >
-                  <div className="border-border aspect-square w-full border-[0.5px] p-4 transition-opacity group-hover:opacity-80">
+                  <div className="border-border aspect-square w-full border p-4 transition-opacity group-hover:opacity-80">
                     <Image src={project.icon} alt="" width={48} height={48} />
                   </div>
                   <p className="text-body-small text-foreground leading-snug font-medium">
