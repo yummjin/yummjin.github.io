@@ -29,10 +29,7 @@ export default function Home({
       </Head>
 
       <main>
-        <section
-          className="relative overflow-hidden"
-          style={{ backgroundColor: "#5b9ed8" }}
-        >
+        <section className="relative overflow-hidden">
           <Image
             src="/images/windows_xp.jpg"
             alt=""
