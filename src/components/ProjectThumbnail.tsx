@@ -26,7 +26,7 @@ export function ProjectThumbnail({
 
   return (
     <Card.Image className="flex aspect-[4/3] flex-col justify-between p-5">
-      <Image src={icon} alt="" width={64} height={64} className="" />
+      <Image src={icon} alt="" width={64} height={64} className="rounded-xl" />
       <div className="flex flex-col gap-1">
         <Card.Title>{title}</Card.Title>
         <Card.Description className="line-clamp-2">

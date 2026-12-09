@@ -127,7 +127,7 @@ export default function Home({
                   style={{ animationDelay: `${index * 80}ms` }}
                 >
                   <div className="border-border aspect-square w-full border p-4 transition-opacity group-hover:opacity-80">
-                    <Image src={project.icon} alt="" width={48} height={48} />
+                    <Image src={project.icon} alt="" width={48} height={48} className="rounded-xl" />
                   </div>
                   <p className="text-body-small text-foreground leading-snug font-medium">
                     {project.title}
