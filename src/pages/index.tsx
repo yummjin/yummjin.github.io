@@ -4,6 +4,7 @@ import Link from "next/link";
 
 import { getAllPosts, type PostMeta } from "@/lib/posts";
 import { getAllProjects } from "@/lib/projects";
+import { HomeWmiCarousel } from "@/components/HomeWmiCarousel";
 
 export const getStaticProps = async () => {
   return {
@@ -65,6 +66,8 @@ export default function Home({
             </p>
           </div>
         </section>
+
+        <HomeWmiCarousel />
 
         <section>
           <div className="px-content mx-auto max-w-[1000px] py-16">
