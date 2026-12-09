@@ -2,9 +2,9 @@ import Head from "next/head";
 import Image from "next/image";
 import Link from "next/link";
 
+import { HomeWmiCarousel } from "@/components/HomeWmiCarousel";
 import { getAllPosts, type PostMeta } from "@/lib/posts";
 import { getAllProjects } from "@/lib/projects";
-import { HomeWmiCarousel } from "@/components/HomeWmiCarousel";
 
 export const getStaticProps = async () => {
   return {
