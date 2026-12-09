@@ -1,5 +1,5 @@
 ---
-title: "ref 톺아보기"
+title: "[React] ref 톺아보기"
 date: "2026-01-09"
 description: "ref에 대해 자세히 알아보자."
 tags: ["React"]

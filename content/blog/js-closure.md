@@ -1,5 +1,5 @@
 ---
-title: "대망의 클로저 이해하기"
+title: "[JS] 대망의 클로저 이해하기"
 date: "2025-12-22"
 description: "JavaScript의 클로저를 이해해보자."
 tags: ["JavaScript"]

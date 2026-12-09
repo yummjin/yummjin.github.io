@@ -1,5 +1,5 @@
 ---
-title: "Symbol 타입 알아보기"
+title: "[JS] Symbol 타입 알아보기"
 date: "2025-11-20"
 description: "Symbol 타입에 대해 알아보자."
 tags: ["JavaScript"]

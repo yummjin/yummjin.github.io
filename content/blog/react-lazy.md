@@ -1,5 +1,5 @@
 ---
-title: "lazy loading이 필요한 이유"
+title: "[React] lazy loading이 필요한 이유"
 date: "2025-11-09"
 description: "lazy loading은 무엇이고 왜 필요할까?"
 tags: ["React"]

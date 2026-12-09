@@ -1,5 +1,5 @@
 ---
-title: "memo, useMemo, useCallback 을 통해 성능 최적화하기"
+title: "[React] memo, useMemo, useCallback 을 통해 성능 최적화하기"
 date: "2025-11-08"
 description: "memo, useMemo, useCallback으로 리렌더링 비용을 줄여보자."
 tags: ["React"]

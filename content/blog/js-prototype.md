@@ -1,5 +1,5 @@
 ---
-title: "프로토타입"
+title: "[JS] 프로토타입"
 date: "2025-11-27"
 description: "프로토타입에 대해 알아보자."
 tags: ["JavaScript"]

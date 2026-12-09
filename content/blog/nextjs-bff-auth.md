@@ -1,5 +1,5 @@
 ---
-title: "Next.js BFF 아키텍처로 정리하는 웹 인증과 보안 설계"
+title: "[Next.js] Next.js BFF 아키텍처로 정리하는 웹 인증과 보안 설계"
 date: "2025-12-15"
 description: "Next.js BFF 아키텍처로 웹 인증과 보안을 설계해보자."
 tags: ["Next.js"]

@@ -1,5 +1,5 @@
 ---
-title: "실행 컨텍스트 이해하기"
+title: "[JS] 실행 컨텍스트 이해하기"
 date: "2025-12-17"
 description: "JavaScript의 실행 컨텍스트를 깊게 알아보자."
 tags: ["JavaScript"]

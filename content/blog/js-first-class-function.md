@@ -1,5 +1,5 @@
 ---
-title: "일급 객체와 함수 톺아보기!"
+title: "[JS] 일급 객체와 함수 톺아보기!"
 date: "2025-12-04"
 description: "일급 객체를 통해 함수에 대해 자세히 알아보자."
 tags: ["JavaScript"]

@@ -1,5 +1,5 @@
 ---
-title: "React 컴포넌트가 렌더링되는 과정"
+title: "[React] React 컴포넌트가 렌더링되는 과정"
 date: "2025-11-07"
 description: "React 컴포넌트는 어떤 과정을 거쳐 렌더링될까?"
 tags: ["React"]

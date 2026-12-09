@@ -1,5 +1,5 @@
 ---
-title: "객체와 프로토타입"
+title: "[JS] 객체와 프로토타입"
 date: "2025-12-10"
 description: "객체와의 관계에 초점을 맞춰 프로토타입을 파헤쳐보자."
 tags: ["JavaScript"]

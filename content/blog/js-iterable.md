@@ -1,5 +1,5 @@
 ---
-title: "이터러블 톺아보기!"
+title: "[JS] 이터러블 톺아보기!"
 date: "2025-11-22"
 description: "이터러블은 무엇이고 왜 필요할까?"
 tags: ["JavaScript"]

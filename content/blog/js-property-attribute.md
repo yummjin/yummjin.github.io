@@ -1,5 +1,5 @@
 ---
-title: "프로퍼티 어트리뷰트"
+title: "[JS] 프로퍼티 어트리뷰트"
 date: "2025-11-28"
 description: "객체 프로퍼티의 동작을 정의하는 프로퍼티 어트리뷰트를 알아보자."
 tags: ["JavaScript"]

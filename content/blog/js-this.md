@@ -1,5 +1,5 @@
 ---
-title: "this 톺아보기"
+title: "[JS] this 톺아보기"
 date: "2025-12-11"
 description: "this에 대해 자세히 알아보자."
 tags: ["JavaScript"]

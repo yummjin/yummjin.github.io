@@ -1,5 +1,5 @@
 ---
-title: "Next.js의 캐시를 활용해 사용자 경험 개선하기 (1)"
+title: "[Next.js] Next.js의 캐시를 활용해 사용자 경험 개선하기 (1)"
 date: "2025-10-14"
 description: "Next.js의 4가지 캐시를 자세히 알아보자."
 tags: ["Next.js"]

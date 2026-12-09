@@ -1,5 +1,5 @@
 ---
-title: "Promise 객체 톺아보기"
+title: "[JS] Promise 객체 톺아보기"
 date: "2025-11-17"
 description: "비동기 처리를 위한 Promise 객체를 자세히 알아보자."
 tags: ["JavaScript"]

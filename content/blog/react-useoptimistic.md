@@ -1,5 +1,5 @@
 ---
-title: "useOptimistic 톺아보기"
+title: "[React] useOptimistic 톺아보기"
 date: "2026-01-12"
 description: "useOptimistic에 대해 자세히 알아보자."
 tags: ["React"]

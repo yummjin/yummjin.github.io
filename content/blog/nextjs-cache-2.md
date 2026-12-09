@@ -1,5 +1,5 @@
 ---
-title: "Next.js의 캐시를 활용해 사용자 경험 개선하기 (2)"
+title: "[Next.js] Next.js의 캐시를 활용해 사용자 경험 개선하기 (2)"
 date: "2025-10-16"
 description: "Next.js 캐시로 페이지 반응 속도와 FCP를 개선해보자."
 tags: ["Next.js"]

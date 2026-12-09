@@ -1,5 +1,5 @@
 ---
-title: "기룡아 밥먹자 개발기 2"
+title: "[Project] 기룡아 밥먹자 개발기 2"
 date: "2026-03-26"
 description: "기룡아 밥먹자 개발기 1편 이후의 이야기를 회고한다."
 tags: ["Project"]
