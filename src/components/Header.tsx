@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { useRouter } from "next/router";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { FiMenu, FiX } from "react-icons/fi";
 import { RiGithubFill, RiLinkedinBoxFill } from "react-icons/ri";
 
@@ -11,9 +11,24 @@ import { EXTERNAL_LINKS, NAV_LINKS } from "@/lib/nav";
 
 const EXTERNAL_ICONS = { GitHub: RiGithubFill, LinkedIn: RiLinkedinBoxFill };
 
-export function Header() {
+export function Header({ showProgress = false }: { showProgress?: boolean }) {
   const { pathname } = useRouter();
   const [open, setOpen] = useState(false);
+  const [progress, setProgress] = useState(0);
+
+  useEffect(() => {
+    if (!showProgress) return;
+
+    const onScroll = () => {
+      const scrolled = window.scrollY;
+      const total =
+        document.documentElement.scrollHeight - window.innerHeight;
+      setProgress(total > 0 ? (scrolled / total) * 100 : 0);
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [showProgress]);
 
   const isLinkActive = (href: string) => pathname.startsWith(href);
 
@@ -81,6 +96,15 @@ export function Header() {
             </Link>
           ))}
         </nav>
+      )}
+
+      {showProgress && (
+        <div className="h-[2px] w-full bg-transparent">
+          <div
+            className="h-full bg-primary transition-[width] duration-100"
+            style={{ width: `${progress}%` }}
+          />
+        </div>
       )}
     </header>
   );
