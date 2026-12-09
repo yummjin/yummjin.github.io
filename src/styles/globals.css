@@ -170,6 +170,13 @@
   }
 }
 
+/* h2 section dividers for readability */
+.prose h2 {
+  border-top: 1px dashed var(--color-border);
+  padding-top: 1.5rem;
+  margin-top: 2.5rem;
+}
+
 /* MDX code rendering: no backtick decoration around inline code, and a
    canvas-colored background on code blocks in light mode (surface = #fff,
    invisible against white page); dark mode keeps the surface (#1d1d1f). */
